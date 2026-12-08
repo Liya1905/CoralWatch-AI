@@ -1,5 +1,7 @@
 ﻿# CoralWatch AI
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Liya1905/CoralWatch-AI/blob/main/notebooks/09_demo.ipynb)
+
 ## Мониторинг состояния коралловых рифов на основе семантической сегментации подводных изображений
 
 Исследовательский проект в рамках проектного практикума НИЯУ МИФИ, 2026.
