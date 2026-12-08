@@ -1,0 +1,16 @@
+{
+    "use_cached_dataset": true,
+    "cache_dir": "cache\\preprocessed",
+    "cache_in_ram": true,
+    "torch_threads": 4,
+    "opencv_threads": 4,
+    "blas_threads": 1,
+    "num_workers": 0,
+    "batch_size": 6,
+    "pin_memory": true,
+    "non_blocking": true,
+    "selection_speed_threshold": 0.95,
+    "benchmark_images_per_second": 28.137042214405525,
+    "benchmark_cpu_pct": 18.2,
+    "benchmark_peak_memory_gib": 10.446150302886963
+}

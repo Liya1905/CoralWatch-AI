@@ -1,0 +1,4 @@
+﻿source,images_with_coral,images_without_coral,images_with_coral_pct
+ground_truth,427,46,90.27484143763213
+segformer_b2,452,21,95.56025369978859
+segformer_b5,435,38,91.9661733615222

@@ -1,0 +1,30 @@
+{
+    "run_id": "segformer_b2_20261207_183251",
+    "before_epoch": 3,
+    "after_epoch": 4,
+    "train_speed_before": 6.607770966644101,
+    "train_speed_after": 17.198343131989215,
+    "training_speedup": 2.6027450434959256,
+    "validation_speedup": 7.009118514756034,
+    "epoch_time_reduction_pct": 62.76283204105866,
+    "epoch_seconds_before": 326.5161409000284,
+    "epoch_seconds_after": 121.58536379999714,
+    "peak_memory_gib_before": 6.255528450012207,
+    "peak_memory_gib_after": 10.436328887939453,
+    "pipeline_config": {
+        "use_cached_dataset": true,
+        "cache_dir": "cache\\preprocessed",
+        "cache_in_ram": true,
+        "torch_threads": 4,
+        "opencv_threads": 4,
+        "blas_threads": 1,
+        "num_workers": 0,
+        "batch_size": 6,
+        "pin_memory": true,
+        "non_blocking": true,
+        "selection_speed_threshold": 0.95,
+        "benchmark_images_per_second": 28.137042214405525,
+        "benchmark_cpu_pct": 18.2,
+        "benchmark_peak_memory_gib": 10.446150302886963
+    }
+}

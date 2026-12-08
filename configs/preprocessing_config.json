@@ -1,0 +1,32 @@
+{
+    "dataset_id": "josauder/coralscapesV2",
+    "model_id": "nvidia/segformer-b2-finetuned-ade-512-512",
+    "image_height": 512,
+    "image_width": 1024,
+    "batch_size": 4,
+    "num_workers": 0,
+    "num_classes": 12,
+    "ignore_index": 255,
+    "seed": 42,
+    "image_mean": [
+        0.485,
+        0.456,
+        0.406
+    ],
+    "image_std": [
+        0.229,
+        0.224,
+        0.225
+    ],
+    "rescale_factor": 0.00392156862745098,
+    "do_resize": false,
+    "do_reduce_labels": false,
+    "augmentation": {
+        "horizontal_flip": 0.5,
+        "rotation_limit": 10,
+        "rotation_probability": 0.3,
+        "brightness_limit": 0.1,
+        "contrast_limit": 0.1,
+        "brightness_contrast_probability": 0.3
+    }
+}

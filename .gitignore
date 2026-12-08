@@ -1,0 +1,74 @@
+# Виртуальное окружение
+.venv/
+venv/
+env/
+
+# Временные файлы Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Временные файлы Jupyter
+.ipynb_checkpoints/
+
+# Кеш датасетов и моделей
+cache/
+.cache/
+
+# Исходные данные и пользовательские фотографии
+data/raw/
+data/demo/
+
+# Подготовленные данные, кроме небольших таблиц
+data/processed/*
+!data/processed/original_classes.csv
+
+# Контрольные точки и веса моделей
+checkpoints/
+models/
+hf_release/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.bin
+
+# Сохранённые массивы предсказаний
+**/predictions/
+**/predicted_masks/
+*.npz
+
+# Журналы обучения
+logs/
+mlruns/
+mlartifacts/
+*.log
+
+# Архивы и резервные копии
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.bak
+
+# Конфиденциальные данные
+.env
+.env.*
+!.env.example
+secrets.json
+credentials.json
+token.json
+*.pem
+*.key
+
+# Настройки редакторов
+.vscode/
+.idea/
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+desktop.ini

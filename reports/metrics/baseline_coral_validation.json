@@ -1,0 +1,23 @@
+{
+    "model_id": "EPFL-ECEO/segformer-b5-finetuned-coralscapesv2-1024-1024-95_class",
+    "dataset_id": "josauder/coralscapesV2",
+    "split": "validation",
+    "independent_evaluation": false,
+    "num_images": 170,
+    "num_classes": 12,
+    "total_parameters": 84667168,
+    "image_height": 1024,
+    "image_width": 1024,
+    "precision": "torch.float32",
+    "aggregation": "softmax_group_sum",
+    "ignore_index": 255,
+    "total_evaluation_seconds": 55.74081320001278,
+    "mean_seconds_per_image": 0.3278871364706634,
+    "coral_health_miou": 0.7270852460209305,
+    "coral_health_dice": 0.8305645467040226,
+    "pixel_accuracy": 0.920246960418441,
+    "miou": 0.7630337933675494,
+    "mean_dice": 0.8564689597245526,
+    "mean_precision": 0.8738647911629265,
+    "mean_recall": 0.8473731649942325
+}

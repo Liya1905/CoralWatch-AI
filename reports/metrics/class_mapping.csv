@@ -1,0 +1,96 @@
+﻿class_id,class_name,new_class_id,new_class_name
+2,acropora alive,0,Живые кораллы
+15,brain coral alive,0,Живые кораллы
+18,branching coral alive,0,Живые кораллы
+26,fungiidae alive,0,Живые кораллы
+29,galaxea alive,0,Живые кораллы
+33,goniopora alive,0,Живые кораллы
+35,hard coral alive,0,Живые кораллы
+41,leather coral alive,0,Живые кораллы
+42,lobophylliidae alive,0,Живые кораллы
+45,massive alive,0,Живые кораллы
+48,meandering coral alive,0,Живые кораллы
+54,nephtheidae alive,0,Живые кораллы
+56,other coral alive,0,Живые кораллы
+59,pavona alive,0,Живые кораллы
+62,pocillopora alive,0,Живые кораллы
+65,porites alive,0,Живые кораллы
+73,seriatopora alive,0,Живые кораллы
+76,soft coral (malacalcyonacea) alive,0,Живые кораллы
+79,stylophora alive,0,Живые кораллы
+82,table acropora alive,0,Живые кораллы
+85,thin plate/encrusting coral alive,0,Живые кораллы
+95,xeniidae alive,0,Живые кораллы
+3,acropora bleached,1,Обесцвеченные кораллы
+16,brain coral bleached,1,Обесцвеченные кораллы
+19,branching coral bleached,1,Обесцвеченные кораллы
+27,fungiidae bleached,1,Обесцвеченные кораллы
+30,galaxea bleached,1,Обесцвеченные кораллы
+36,hard coral bleached,1,Обесцвеченные кораллы
+43,lobophylliidae bleached,1,Обесцвеченные кораллы
+46,massive bleached,1,Обесцвеченные кораллы
+49,meandering coral bleached,1,Обесцвеченные кораллы
+52,millepora bleached,1,Обесцвеченные кораллы
+57,other coral bleached,1,Обесцвеченные кораллы
+60,pavona bleached,1,Обесцвеченные кораллы
+63,pocillopora bleached,1,Обесцвеченные кораллы
+66,porites bleached,1,Обесцвеченные кораллы
+74,seriatopora bleached,1,Обесцвеченные кораллы
+77,soft coral (malacalcyonacea) bleached,1,Обесцвеченные кораллы
+80,stylophora bleached,1,Обесцвеченные кораллы
+83,table acropora bleached,1,Обесцвеченные кораллы
+86,thin plate/encrusting coral bleached,1,Обесцвеченные кораллы
+4,acropora dead,2,Мёртвые кораллы
+17,brain coral dead,2,Мёртвые кораллы
+20,branching coral dead,2,Мёртвые кораллы
+28,fungiidae dead,2,Мёртвые кораллы
+31,galaxea dead,2,Мёртвые кораллы
+34,goniopora dead,2,Мёртвые кораллы
+37,hard coral dead,2,Мёртвые кораллы
+44,lobophylliidae dead,2,Мёртвые кораллы
+47,massive dead,2,Мёртвые кораллы
+50,meandering coral dead,2,Мёртвые кораллы
+53,millepora dead,2,Мёртвые кораллы
+58,other coral dead,2,Мёртвые кораллы
+61,pavona dead,2,Мёртвые кораллы
+64,pocillopora dead,2,Мёртвые кораллы
+67,porites dead,2,Мёртвые кораллы
+75,seriatopora dead,2,Мёртвые кораллы
+81,stylophora dead,2,Мёртвые кораллы
+84,table acropora dead,2,Мёртвые кораллы
+87,thin plate/encrusting coral dead,2,Мёртвые кораллы
+92,turbinaria dead,2,Мёртвые кораллы
+5,algae covered brain coral,3,"Кораллы, покрытые водорослями"
+6,algae covered branching coral,3,"Кораллы, покрытые водорослями"
+7,algae covered lobophylliidae,3,"Кораллы, покрытые водорослями"
+8,algae covered massive coral,3,"Кораллы, покрытые водорослями"
+9,algae covered pocillopora,3,"Кораллы, покрытые водорослями"
+10,algae covered porites,3,"Кораллы, покрытые водорослями"
+12,algae covered table acropora,3,"Кораллы, покрытые водорослями"
+21,cirrhipathes,4,Кораллы с неопределённым состоянием
+51,millepora,4,Кораллы с неопределённым состоянием
+91,turbinaria,4,Кораллы с неопределённым состоянием
+72,seagrass,5,Морская растительность
+11,algae covered substrate,6,"Субстрат, покрытый водорослями"
+1,acanthaster planci,7,Морские животные и другие организмы
+13,anemone,7,Морские животные и другие организмы
+23,dead giant clam,7,Морские животные и другие организмы
+24,feather worm,7,Морские животные и другие организмы
+25,fish,7,Морские животные и другие организмы
+32,giant clam,7,Морские животные и другие организмы
+55,other animal,7,Морские животные и другие организмы
+70,sea cucumber,7,Морские животные и другие организмы
+71,sea urchin,7,Морские животные и другие организмы
+78,sponge,7,Морские животные и другие организмы
+38,hard substrate,8,Субстрат
+68,rubble,8,Субстрат
+69,sand,8,Субстрат
+93,water column,9,Вода
+94,water surface,9,Вода
+39,human,10,Антропогенные объекты
+40,human-made structure,10,Антропогенные объекты
+88,transect line,10,Антропогенные объекты
+89,transect tools,10,Антропогенные объекты
+90,trash,10,Антропогенные объекты
+14,background,11,Фон и тёмные области
+22,dark,11,Фон и тёмные области

@@ -1,0 +1,36 @@
+# Основные библиотеки машинного обучения
+transformers==5.26.0
+datasets==5.2.0
+accelerate==1.16.0
+safetensors==0.8.0
+
+# Обработка изображений и аугментация
+albumentations==2.0.8
+opencv-python-headless==5.1.0.95
+pillow==13.0.0
+
+# Анализ данных и вычисления
+numpy==2.5.4
+pandas==3.1.2
+scipy==1.18.1
+scikit-learn==1.9.1
+
+# Визуализация
+matplotlib==3.11.2
+seaborn==0.13.2
+
+# Метрики качества
+evaluate==0.4.6
+torchmetrics==1.9.0
+
+# Профилирование вычислительного конвейера
+psutil==7.2.2
+threadpoolctl==3.8.0
+
+# Вспомогательные библиотеки
+tqdm==4.70.1
+PyYAML==6.0.4
+
+# Локальная среда выполнения
+notebook==7.6.6
+ipykernel==7.4.0

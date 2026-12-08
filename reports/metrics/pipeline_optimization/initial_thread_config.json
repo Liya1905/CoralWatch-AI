@@ -1,0 +1,12 @@
+{
+    "Логические процессоры": 20,
+    "PyTorch intra-op": 20,
+    "PyTorch inter-op": 20,
+    "OpenCV": 20,
+    "OpenCV CPU": 20,
+    "OMP_NUM_THREADS": "Не задано",
+    "MKL_NUM_THREADS": "Не задано",
+    "OPENBLAS_NUM_THREADS": "Не задано",
+    "DataLoader workers": 0,
+    "Потоков процесса Python": 61
+}

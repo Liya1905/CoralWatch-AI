@@ -1,0 +1,12 @@
+{
+    "num_images": 473,
+    "num_comparable_images": 473,
+    "b2_wins": 34,
+    "b5_wins": 439,
+    "equal_results": 0,
+    "b2_win_share": 0.07188160676532769,
+    "b5_win_share": 0.9281183932346723,
+    "mean_miou_difference_pp": -12.918779437949498,
+    "median_miou_difference_pp": -12.7187357818886,
+    "examples_per_group": 4
+}

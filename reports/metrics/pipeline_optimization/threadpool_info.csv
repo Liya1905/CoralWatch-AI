@@ -1,0 +1,5 @@
+﻿user_api,internal_api,num_threads,prefix,filepath,version,threading_layer,architecture
+openmp,openmp,20,libiomp,D:\ML\CoralWatch-AI\.venv\Lib\site-packages\torch\lib\libiomp5md.dll,,,
+openmp,openmp,1,libiomp,D:\ML\CoralWatch-AI\.venv\Lib\site-packages\torch\lib\libiompstubs5md.dll,,,
+blas,openblas,20,libscipy_openblas,D:\ML\CoralWatch-AI\.venv\Lib\site-packages\numpy.libs\libscipy_openblas64_-ed4f167a5330424524f45258e7ca2c8d.dll,0.3.34.106.0,pthreads,Haswell
+blas,openblas,20,libscipy_openblas,D:\ML\CoralWatch-AI\.venv\Lib\site-packages\scipy.libs\libscipy_openblas-197ee2fc9b4d071f7e048078cac74115.dll,0.3.31.dev,pthreads,Haswell

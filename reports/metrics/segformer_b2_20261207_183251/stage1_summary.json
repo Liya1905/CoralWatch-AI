@@ -1,0 +1,11 @@
+{
+    "completed_epochs": 3,
+    "best_epoch": 3,
+    "initial_miou": 0.018566805668021474,
+    "best_miou": 0.33821527801849266,
+    "miou_improvement": 0.31964847235047117,
+    "best_coral_health_miou": 0.24960781828225515,
+    "mean_epoch_seconds": 340.15130439998273,
+    "total_training_seconds": 1020.4539131999481,
+    "peak_memory_gib": 6.255528450012207
+}

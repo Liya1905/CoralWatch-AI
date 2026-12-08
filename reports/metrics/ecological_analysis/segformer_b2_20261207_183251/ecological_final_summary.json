@@ -1,0 +1,52 @@
+{
+    "run_id": "segformer_b2_20261207_183251",
+    "dataset_id": "josauder/coralscapesV2",
+    "split": "test",
+    "num_images": 473,
+    "num_common_coral_images": 423,
+    "num_images_without_coral": 46,
+    "evaluation_region": "ground_truth_valid_pixels",
+    "error_units": "percentage_points",
+    "models": {
+        "SegFormer B2": {
+            "coral_cover_mae": 5.475498426315837,
+            "coral_cover_rmse": 12.793096555237202,
+            "coral_cover_bias": 3.2009202557467824,
+            "coral_cover_median_ae": 2.4238281829562034,
+            "coral_cover_p95_ae": 15.149787552625822,
+            "composition_mean_mae": 7.981123178812655,
+            "composition_mae_by_class": {
+                "class_0_coral_pct": 16.149416310078163,
+                "class_1_coral_pct": 4.071602537698932,
+                "class_2_coral_pct": 15.562468362158109,
+                "class_3_coral_pct": 2.4334895731023813,
+                "class_4_coral_pct": 1.6886391110256942
+            },
+            "false_positive_images": 26,
+            "false_positive_rate_pct": 56.52173913043478,
+            "mean_false_cover_pct": 8.56909873973767,
+            "max_false_cover_pct": 97.15104103088379,
+            "false_cover_above_50_pct": 4
+        },
+        "SegFormer B5": {
+            "coral_cover_mae": 2.794130512953857,
+            "coral_cover_rmse": 6.489043061007062,
+            "coral_cover_bias": -0.10550108538452092,
+            "coral_cover_median_ae": 1.1168558693985204,
+            "coral_cover_p95_ae": 10.000644460202528,
+            "composition_mean_mae": 5.411197058295393,
+            "composition_mae_by_class": {
+                "class_0_coral_pct": 10.622911563749463,
+                "class_1_coral_pct": 2.689303331483447,
+                "class_2_coral_pct": 10.064818268005187,
+                "class_3_coral_pct": 2.3287991177750316,
+                "class_4_coral_pct": 1.3501530104638402
+            },
+            "false_positive_images": 12,
+            "false_positive_rate_pct": 26.08695652173913,
+            "mean_false_cover_pct": 2.352626059660079,
+            "max_false_cover_pct": 44.008174045477766,
+            "false_cover_above_50_pct": 0
+        }
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "sample_index": 0,
+    "model": "SegFormer B2",
+    "best_epoch": 16,
+    "image_height": 1024,
+    "image_width": 2048,
+    "inference_seconds": 17.89682379999431,
+    "metrics": {
+        "pixel_accuracy": 0.6334387800506105,
+        "miou": 0.2724866467408761,
+        "mean_dice": 0.3479566740295508,
+        "mean_precision": 0.4012428443024111,
+        "mean_recall": 0.4516625154550258,
+        "coral_health_miou": 0.18706515331175264,
+        "coral_health_dice": 0.24441050318229002
+    }
+}

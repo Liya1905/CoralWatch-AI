@@ -1,0 +1,24 @@
+{
+    "run_id": "segformer_b2_20261207_183251",
+    "num_test_images": 473,
+    "num_images_with_coral": 427,
+    "num_images_without_coral": 46,
+    "num_common_coral_images": 423,
+    "metrics": [
+        "mae",
+        "rmse",
+        "bias",
+        "median_ae",
+        "p95_ae"
+    ],
+    "error_units": "percentage_points",
+    "evaluation_region": "ground_truth_valid_pixels",
+    "composition_evaluation": "common_coral_positive_images",
+    "false_cover_thresholds_pct": [
+        1,
+        5,
+        10,
+        25,
+        50
+    ]
+}

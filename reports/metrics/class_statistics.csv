@@ -1,0 +1,513 @@
+class_id,pixel_count,image_count,class_name,split,pixel_share_pct,image_share_pct
+0,475770728,1763,Unknown / special label,train,12.674031390824132,98.49162011173185
+1,2725111,69,acanthaster planci,train,0.07259408854905454,3.8547486033519553
+2,55095180,563,acropora alive,train,1.4676776012228854,31.452513966480446
+3,665074,20,acropora bleached,train,0.01771687129356342,1.1173184357541899
+4,3708465,68,acropora dead,train,0.09878960401652245,3.798882681564246
+5,159195,5,algae covered brain coral,train,0.0042407872290584625,0.27932960893854747
+6,1113506,35,algae covered branching coral,train,0.029662627747604964,1.9553072625698324
+7,774497,2,algae covered lobophylliidae,train,0.020631784833343336,0.11173184357541899
+8,2019270,23,algae covered massive coral,train,0.05379122728742035,1.2849162011173185
+9,2116869,34,algae covered pocillopora,train,0.05639116191331235,1.899441340782123
+10,936062,18,algae covered porites,train,0.024935706367705788,1.005586592178771
+11,184437416,893,algae covered substrate,train,4.913218620769139,49.88826815642458
+12,21256939,99,algae covered table acropora,train,0.5662624796009597,5.53072625698324
+13,2591032,42,anemone,train,0.06902236512253405,2.346368715083799
+14,717968842,1641,background,train,19.125934206573657,91.67597765363128
+15,9653312,281,brain coral alive,train,0.2571540704652584,15.69832402234637
+16,546087,10,brain coral bleached,train,0.014547182860987147,0.5586592178770949
+17,1505547,57,brain coral dead,train,0.04010618731962236,3.1843575418994416
+18,14891592,751,branching coral alive,train,0.39669633577655816,41.95530726256983
+19,1463575,85,branching coral bleached,train,0.03898809741995188,4.748603351955307
+20,29446927,707,branching coral dead,train,0.78443513902206,39.497206703910614
+21,132216,27,cirrhipathes,train,0.0035220950675410264,1.5083798882681565
+22,175934205,1667,dark,train,4.6867020303310625,93.12849162011173
+23,788320,56,dead giant clam,train,0.021000015003055168,3.128491620111732
+24,212469,28,feather worm,train,0.005659950512081551,1.564245810055866
+25,26037790,1621,fish,train,0.6936193178485892,90.55865921787709
+26,824502,64,fungiidae alive,train,0.021963865397362736,3.5754189944134076
+27,68901,4,fungiidae bleached,train,0.0018354501138186322,0.22346368715083798
+28,14829,4,fungiidae dead,train,0.00039502895078179554,0.22346368715083798
+29,2644274,127,galaxea alive,train,0.07044067595924079,7.094972067039105
+30,8506,4,galaxea bleached,train,0.00022659088646233413,0.22346368715083798
+31,578892,34,galaxea dead,train,0.015421073529973375,1.899441340782123
+32,1780261,76,giant clam,train,0.04742427911172366,4.245810055865921
+33,10652350,38,goniopora alive,train,0.28376739118352284,2.1229050279329607
+34,1172603,20,goniopora dead,train,0.031236909621254694,1.1173184357541899
+35,15160178,484,hard coral alive,train,0.4038511840990802,27.039106145251395
+36,744980,61,hard coral bleached,train,0.01984548302336112,3.4078212290502794
+37,2397741,82,hard coral dead,train,0.06387329634341447,4.581005586592179
+38,463906885,1681,hard substrate,train,12.357991101355525,93.91061452513966
+39,43809169,149,human,train,1.1670301480000245,8.324022346368714
+40,5511898,50,human-made structure,train,0.1468311608170664,2.793296089385475
+41,6859608,49,leather coral alive,train,0.18273273659817998,2.7374301675977653
+42,26490058,362,lobophylliidae alive,train,0.7056672613048021,20.22346368715084
+43,720343,6,lobophylliidae bleached,train,0.019189179276620876,0.33519553072625696
+44,10853127,128,lobophylliidae dead,train,0.28911587912277137,7.150837988826815
+45,110640903,1168,massive alive,train,2.9473571937177434,65.25139664804469
+46,2507138,57,massive bleached,train,0.06678751727056237,3.1843575418994416
+47,20123795,601,massive dead,train,0.5360767162045953,33.57541899441341
+48,1874037,105,meandering coral alive,train,0.04992237304176033,5.865921787709497
+49,11184,2,meandering coral bleached,train,0.00029792998756110337,0.11173184357541899
+50,322508,16,meandering coral dead,train,0.00859127364345103,0.8938547486033519
+51,11790227,104,millepora,train,0.3140792367178635,5.810055865921788
+52,46689,2,millepora bleached,train,0.0012437458144885867,0.11173184357541899
+53,333626,12,millepora dead,train,0.00888744546048468,0.6703910614525139
+54,11374702,43,nephtheidae alive,train,0.3030100881054415,2.4022346368715084
+55,1007816,55,other animal,train,0.026847157398415675,3.072625698324022
+56,4415761,120,other coral alive,train,0.11763122494660276,6.70391061452514
+57,1378121,62,other coral bleached,train,0.036711692810058594,3.4636871508379885
+58,3138306,56,other coral dead,train,0.08360116841406795,3.128491620111732
+59,6837879,70,pavona alive,train,0.1821538989104372,3.910614525139665
+60,15853,1,pavona bleached,train,0.00042230723290470065,0.055865921787709494
+61,580643,3,pavona dead,train,0.01546771832684565,0.16759776536312848
+62,63128798,583,pocillopora alive,train,1.6816847284412917,32.56983240223464
+63,10190758,115,pocillopora bleached,train,0.27147106618188616,6.424581005586592
+64,7406157,214,pocillopora dead,train,0.19729222665285934,11.955307262569832
+65,220062867,901,porites alive,train,5.862243135548171,50.33519553072626
+66,809160,31,porites bleached,train,0.0215551706665721,1.7318435754189943
+67,20201210,452,porites dead,train,0.5381389703164554,25.251396648044693
+68,163922505,962,rubble,train,4.366722986018858,53.74301675977654
+69,223400619,1060,sand,train,5.951157335462517,59.217877094972074
+70,1390856,102,sea cucumber,train,0.03705093980501484,5.698324022346369
+71,2630862,100,sea urchin,train,0.07008339439690446,5.58659217877095
+72,28336164,32,seagrass,train,0.7548455819071338,1.7877094972067038
+73,1211567,28,seriatopora alive,train,0.03227486956718914,1.564245810055866
+74,4701,1,seriatopora bleached,train,0.00012522969165993804,0.055865921787709494
+75,5504,1,seriatopora dead,train,0.00014662076641061453,0.055865921787709494
+76,8011259,68,soft coral (malacalcyonacea) alive,train,0.21341150699381053,3.798882681564246
+77,5585076,41,soft coral (malacalcyonacea) bleached,train,0.14878054570885343,2.2905027932960893
+78,9255614,310,sponge,train,0.24655981436788035,17.318435754189945
+79,8224586,331,stylophora alive,train,0.219094313722749,18.491620111731844
+80,682043,15,stylophora bleached,train,0.0181689075917505,0.8379888268156425
+81,597602,22,stylophora dead,train,0.015919488235558877,1.2290502793296088
+82,108699554,315,table acropora alive,train,2.8956416998495604,17.59776536312849
+83,2964197,51,table acropora bleached,train,0.07896308792369992,2.8491620111731844
+84,37686069,215,table acropora dead,train,1.0039172092629545,12.011173184357542
+85,44513333,516,thin plate/encrusting coral alive,train,1.185788335746893,28.826815642458097
+86,368018,15,thin plate/encrusting coral bleached,train,0.009803612138971936,0.8379888268156425
+87,1686187,103,thin plate/encrusting coral dead,train,0.04491824677536607,5.754189944134079
+88,9990426,822,transect line,train,0.2661344325742242,45.92178770949721
+89,5713428,208,transect tools,train,0.15219970788369633,11.620111731843576
+90,2234437,49,trash,train,0.059523049679548384,2.7374301675977653
+91,3964527,44,turbinaria,train,0.10561082616198662,2.4581005586592175
+92,208222,1,turbinaria dead,train,0.005546814902534698,0.055865921787709494
+93,194840412,725,water column,train,5.19034348386626,40.502793296089386
+94,30410149,53,water surface,train,0.81009435920076,2.9608938547486034
+95,33016694,217,xeniidae alive,train,0.8795299743140876,12.12290502793296
+96,0,0,Unknown / special label,train,0.0,0.0
+97,0,0,Unknown / special label,train,0.0,0.0
+98,0,0,Unknown / special label,train,0.0,0.0
+99,0,0,Unknown / special label,train,0.0,0.0
+100,0,0,Unknown / special label,train,0.0,0.0
+101,0,0,Unknown / special label,train,0.0,0.0
+102,0,0,Unknown / special label,train,0.0,0.0
+103,0,0,Unknown / special label,train,0.0,0.0
+104,0,0,Unknown / special label,train,0.0,0.0
+105,0,0,Unknown / special label,train,0.0,0.0
+106,0,0,Unknown / special label,train,0.0,0.0
+107,0,0,Unknown / special label,train,0.0,0.0
+108,0,0,Unknown / special label,train,0.0,0.0
+109,0,0,Unknown / special label,train,0.0,0.0
+110,0,0,Unknown / special label,train,0.0,0.0
+111,0,0,Unknown / special label,train,0.0,0.0
+112,0,0,Unknown / special label,train,0.0,0.0
+113,0,0,Unknown / special label,train,0.0,0.0
+114,0,0,Unknown / special label,train,0.0,0.0
+115,0,0,Unknown / special label,train,0.0,0.0
+116,0,0,Unknown / special label,train,0.0,0.0
+117,0,0,Unknown / special label,train,0.0,0.0
+118,0,0,Unknown / special label,train,0.0,0.0
+119,0,0,Unknown / special label,train,0.0,0.0
+120,0,0,Unknown / special label,train,0.0,0.0
+121,0,0,Unknown / special label,train,0.0,0.0
+122,0,0,Unknown / special label,train,0.0,0.0
+123,0,0,Unknown / special label,train,0.0,0.0
+124,0,0,Unknown / special label,train,0.0,0.0
+125,0,0,Unknown / special label,train,0.0,0.0
+126,0,0,Unknown / special label,train,0.0,0.0
+127,0,0,Unknown / special label,train,0.0,0.0
+128,0,0,Unknown / special label,train,0.0,0.0
+129,0,0,Unknown / special label,train,0.0,0.0
+130,0,0,Unknown / special label,train,0.0,0.0
+131,0,0,Unknown / special label,train,0.0,0.0
+132,0,0,Unknown / special label,train,0.0,0.0
+133,0,0,Unknown / special label,train,0.0,0.0
+134,0,0,Unknown / special label,train,0.0,0.0
+135,0,0,Unknown / special label,train,0.0,0.0
+136,0,0,Unknown / special label,train,0.0,0.0
+137,0,0,Unknown / special label,train,0.0,0.0
+138,0,0,Unknown / special label,train,0.0,0.0
+139,0,0,Unknown / special label,train,0.0,0.0
+140,0,0,Unknown / special label,train,0.0,0.0
+141,0,0,Unknown / special label,train,0.0,0.0
+142,0,0,Unknown / special label,train,0.0,0.0
+143,0,0,Unknown / special label,train,0.0,0.0
+144,0,0,Unknown / special label,train,0.0,0.0
+145,0,0,Unknown / special label,train,0.0,0.0
+146,0,0,Unknown / special label,train,0.0,0.0
+147,0,0,Unknown / special label,train,0.0,0.0
+148,0,0,Unknown / special label,train,0.0,0.0
+149,0,0,Unknown / special label,train,0.0,0.0
+150,0,0,Unknown / special label,train,0.0,0.0
+151,0,0,Unknown / special label,train,0.0,0.0
+152,0,0,Unknown / special label,train,0.0,0.0
+153,0,0,Unknown / special label,train,0.0,0.0
+154,0,0,Unknown / special label,train,0.0,0.0
+155,0,0,Unknown / special label,train,0.0,0.0
+156,0,0,Unknown / special label,train,0.0,0.0
+157,0,0,Unknown / special label,train,0.0,0.0
+158,0,0,Unknown / special label,train,0.0,0.0
+159,0,0,Unknown / special label,train,0.0,0.0
+160,0,0,Unknown / special label,train,0.0,0.0
+161,0,0,Unknown / special label,train,0.0,0.0
+162,0,0,Unknown / special label,train,0.0,0.0
+163,0,0,Unknown / special label,train,0.0,0.0
+164,0,0,Unknown / special label,train,0.0,0.0
+165,0,0,Unknown / special label,train,0.0,0.0
+166,0,0,Unknown / special label,train,0.0,0.0
+167,0,0,Unknown / special label,train,0.0,0.0
+168,0,0,Unknown / special label,train,0.0,0.0
+169,0,0,Unknown / special label,train,0.0,0.0
+170,0,0,Unknown / special label,train,0.0,0.0
+171,0,0,Unknown / special label,train,0.0,0.0
+172,0,0,Unknown / special label,train,0.0,0.0
+173,0,0,Unknown / special label,train,0.0,0.0
+174,0,0,Unknown / special label,train,0.0,0.0
+175,0,0,Unknown / special label,train,0.0,0.0
+176,0,0,Unknown / special label,train,0.0,0.0
+177,0,0,Unknown / special label,train,0.0,0.0
+178,0,0,Unknown / special label,train,0.0,0.0
+179,0,0,Unknown / special label,train,0.0,0.0
+180,0,0,Unknown / special label,train,0.0,0.0
+181,0,0,Unknown / special label,train,0.0,0.0
+182,0,0,Unknown / special label,train,0.0,0.0
+183,0,0,Unknown / special label,train,0.0,0.0
+184,0,0,Unknown / special label,train,0.0,0.0
+185,0,0,Unknown / special label,train,0.0,0.0
+186,0,0,Unknown / special label,train,0.0,0.0
+187,0,0,Unknown / special label,train,0.0,0.0
+188,0,0,Unknown / special label,train,0.0,0.0
+189,0,0,Unknown / special label,train,0.0,0.0
+190,0,0,Unknown / special label,train,0.0,0.0
+191,0,0,Unknown / special label,train,0.0,0.0
+192,0,0,Unknown / special label,train,0.0,0.0
+193,0,0,Unknown / special label,train,0.0,0.0
+194,0,0,Unknown / special label,train,0.0,0.0
+195,0,0,Unknown / special label,train,0.0,0.0
+196,0,0,Unknown / special label,train,0.0,0.0
+197,0,0,Unknown / special label,train,0.0,0.0
+198,0,0,Unknown / special label,train,0.0,0.0
+199,0,0,Unknown / special label,train,0.0,0.0
+200,0,0,Unknown / special label,train,0.0,0.0
+201,0,0,Unknown / special label,train,0.0,0.0
+202,0,0,Unknown / special label,train,0.0,0.0
+203,0,0,Unknown / special label,train,0.0,0.0
+204,0,0,Unknown / special label,train,0.0,0.0
+205,0,0,Unknown / special label,train,0.0,0.0
+206,0,0,Unknown / special label,train,0.0,0.0
+207,0,0,Unknown / special label,train,0.0,0.0
+208,0,0,Unknown / special label,train,0.0,0.0
+209,0,0,Unknown / special label,train,0.0,0.0
+210,0,0,Unknown / special label,train,0.0,0.0
+211,0,0,Unknown / special label,train,0.0,0.0
+212,0,0,Unknown / special label,train,0.0,0.0
+213,0,0,Unknown / special label,train,0.0,0.0
+214,0,0,Unknown / special label,train,0.0,0.0
+215,0,0,Unknown / special label,train,0.0,0.0
+216,0,0,Unknown / special label,train,0.0,0.0
+217,0,0,Unknown / special label,train,0.0,0.0
+218,0,0,Unknown / special label,train,0.0,0.0
+219,0,0,Unknown / special label,train,0.0,0.0
+220,0,0,Unknown / special label,train,0.0,0.0
+221,0,0,Unknown / special label,train,0.0,0.0
+222,0,0,Unknown / special label,train,0.0,0.0
+223,0,0,Unknown / special label,train,0.0,0.0
+224,0,0,Unknown / special label,train,0.0,0.0
+225,0,0,Unknown / special label,train,0.0,0.0
+226,0,0,Unknown / special label,train,0.0,0.0
+227,0,0,Unknown / special label,train,0.0,0.0
+228,0,0,Unknown / special label,train,0.0,0.0
+229,0,0,Unknown / special label,train,0.0,0.0
+230,0,0,Unknown / special label,train,0.0,0.0
+231,0,0,Unknown / special label,train,0.0,0.0
+232,0,0,Unknown / special label,train,0.0,0.0
+233,0,0,Unknown / special label,train,0.0,0.0
+234,0,0,Unknown / special label,train,0.0,0.0
+235,0,0,Unknown / special label,train,0.0,0.0
+236,0,0,Unknown / special label,train,0.0,0.0
+237,0,0,Unknown / special label,train,0.0,0.0
+238,0,0,Unknown / special label,train,0.0,0.0
+239,0,0,Unknown / special label,train,0.0,0.0
+240,0,0,Unknown / special label,train,0.0,0.0
+241,0,0,Unknown / special label,train,0.0,0.0
+242,0,0,Unknown / special label,train,0.0,0.0
+243,0,0,Unknown / special label,train,0.0,0.0
+244,0,0,Unknown / special label,train,0.0,0.0
+245,0,0,Unknown / special label,train,0.0,0.0
+246,0,0,Unknown / special label,train,0.0,0.0
+247,0,0,Unknown / special label,train,0.0,0.0
+248,0,0,Unknown / special label,train,0.0,0.0
+249,0,0,Unknown / special label,train,0.0,0.0
+250,0,0,Unknown / special label,train,0.0,0.0
+251,0,0,Unknown / special label,train,0.0,0.0
+252,0,0,Unknown / special label,train,0.0,0.0
+253,0,0,Unknown / special label,train,0.0,0.0
+254,0,0,Unknown / special label,train,0.0,0.0
+255,0,0,Unknown / special label,train,0.0,0.0
+0,47218826,169,Unknown / special label,validation,13.244524002075195,99.41176470588235
+1,41072,3,acanthaster planci,validation,0.0115203857421875,1.7647058823529411
+2,4703995,50,acropora alive,validation,1.319435063530417,29.411764705882355
+3,38134,3,acropora bleached,validation,0.0106962989358341,1.7647058823529411
+4,1684803,20,acropora dead,validation,0.4725745145012351,11.76470588235294
+5,0,0,algae covered brain coral,validation,0.0,0.0
+6,94904,3,algae covered branching coral,validation,0.026619855095358455,1.7647058823529411
+7,0,0,algae covered lobophylliidae,validation,0.0,0.0
+8,102062,2,algae covered massive coral,validation,0.028627620023839614,1.1764705882352942
+9,91610,1,algae covered pocillopora,validation,0.0256959129782284,0.5882352941176471
+10,26878,1,algae covered porites,validation,0.007539075963637408,0.5882352941176471
+11,5504099,35,algae covered substrate,validation,1.5438581915462717,20.588235294117645
+12,66064,1,algae covered table acropora,validation,0.018530452952665442,0.5882352941176471
+13,25724,2,anemone,validation,0.007215387680951287,1.1764705882352942
+14,102117828,164,background,validation,28.643279356115002,96.47058823529412
+15,264086,8,brain coral alive,validation,0.07407412809484146,4.705882352941177
+16,345746,5,brain coral bleached,validation,0.09697914123535156,2.941176470588235
+17,212324,9,brain coral dead,validation,0.059555278104894305,5.294117647058823
+18,361071,34,branching coral alive,validation,0.10127768797032974,20.0
+19,304855,17,branching coral bleached,validation,0.0855095246258904,10.0
+20,7948114,87,branching coral dead,validation,2.229385936961455,51.17647058823529
+21,24484,5,cirrhipathes,validation,0.006867577047909008,2.941176470588235
+22,9784776,154,dark,validation,2.744555753820083,90.58823529411765
+23,66522,11,dead giant clam,validation,0.018658918492934284,6.470588235294119
+24,7475,2,feather worm,validation,0.002096681033863741,1.1764705882352942
+25,1080126,155,fish,validation,0.30296718373018156,91.17647058823529
+26,65107,5,fungiidae alive,validation,0.018262021681841684,2.941176470588235
+27,56928,1,fungiidae bleached,validation,0.015967873965992647,0.5882352941176471
+28,0,0,fungiidae dead,validation,0.0,0.0
+29,207458,3,galaxea alive,validation,0.05819040186264935,1.7647058823529411
+30,10222,2,galaxea bleached,validation,0.0028671937830307905,1.1764705882352942
+31,181548,5,galaxea dead,validation,0.050922842586741734,2.941176470588235
+32,527467,32,giant clam,validation,0.14795050901525159,18.823529411764707
+33,967853,3,goniopora alive,validation,0.27147545534021716,1.7647058823529411
+34,97760,1,goniopora dead,validation,0.027420941521139705,0.5882352941176471
+35,246045,15,hard coral alive,validation,0.06901376387652229,8.823529411764707
+36,224738,15,hard coral bleached,validation,0.06303731132956113,8.823529411764707
+37,896047,10,hard coral dead,validation,0.25133441476260915,5.88235294117647
+38,51557025,163,hard substrate,validation,14.461356050827924,95.88235294117648
+39,7102279,14,human,validation,1.9921356088974898,8.235294117647058
+40,57891,3,human-made structure,validation,0.016237988191492417,1.7647058823529411
+41,1119560,19,leather coral alive,validation,0.31402812284581805,11.176470588235295
+42,2444217,30,lobophylliidae alive,validation,0.6855844048892751,17.647058823529413
+43,0,0,lobophylliidae bleached,validation,0.0,0.0
+44,729635,14,lobophylliidae dead,validation,0.20465710583855123,8.235294117647058
+45,4497746,95,massive alive,validation,1.2615837770349838,55.88235294117647
+46,1227611,19,massive bleached,validation,0.3443356121287626,11.176470588235295
+47,2214927,62,massive dead,validation,0.6212702919455135,36.470588235294116
+48,0,0,meandering coral alive,validation,0.0,0.0
+49,0,0,meandering coral bleached,validation,0.0,0.0
+50,29483,2,meandering coral dead,validation,0.008269758785472196,1.1764705882352942
+51,1317791,7,millepora,validation,0.3696304209092084,4.117647058823529
+52,0,0,millepora bleached,validation,0.0,0.0
+53,217296,3,millepora dead,validation,0.06094988654641544,1.7647058823529411
+54,33893,1,nephtheidae alive,validation,0.009506730472340304,0.5882352941176471
+55,2447,1,other animal,validation,0.0006863650153664982,0.5882352941176471
+56,36533,2,other coral alive,validation,0.010247230529785156,1.1764705882352942
+57,60571,2,other coral bleached,validation,0.016989707946777344,1.1764705882352942
+58,0,0,other coral dead,validation,0.0,0.0
+59,66209,2,pavona alive,validation,0.018571124357335708,1.1764705882352942
+60,71386,1,pavona bleached,validation,0.020023233750287226,0.5882352941176471
+61,0,0,pavona dead,validation,0.0,0.0
+62,2092723,54,pocillopora alive,validation,0.5869929930743049,31.76470588235294
+63,19571,3,pocillopora bleached,validation,0.005489517660701976,1.7647058823529411
+64,1066925,31,pocillopora dead,validation,0.29926440295051127,18.235294117647058
+65,9019296,71,porites alive,validation,2.5298443962545956,41.76470588235294
+66,1200816,15,porites bleached,validation,0.3368198170381434,8.823529411764707
+67,2354778,37,porites dead,validation,0.6604974410113166,21.764705882352942
+68,7779680,95,rubble,validation,2.1821414723115806,55.88235294117647
+69,42662052,104,sand,validation,11.966383316937614,61.1764705882353
+70,85282,6,sea cucumber,validation,0.02392095677992877,3.5294117647058822
+71,12927,1,sea urchin,validation,0.0036259258494657633,0.5882352941176471
+72,0,0,seagrass,validation,0.0,0.0
+73,398299,15,seriatopora alive,validation,0.11171986075008616,8.823529411764707
+74,0,0,seriatopora bleached,validation,0.0,0.0
+75,0,0,seriatopora dead,validation,0.0,0.0
+76,61020,2,soft coral (malacalcyonacea) alive,validation,0.01711564905503217,1.1764705882352942
+77,13262,1,soft coral (malacalcyonacea) bleached,validation,0.003719890818876379,0.5882352941176471
+78,299918,21,sponge,validation,0.08412473341997932,12.352941176470589
+79,137924,11,stylophora alive,validation,0.03868664012235754,6.470588235294119
+80,0,0,stylophora bleached,validation,0.0,0.0
+81,213544,6,stylophora dead,validation,0.05989747888901655,3.5294117647058822
+82,2674050,14,table acropora alive,validation,0.7500508252312155,8.235294117647058
+83,132467,5,table acropora bleached,validation,0.037155992844525504,2.941176470588235
+84,2925077,19,table acropora dead,validation,0.8204620024737189,11.176470588235295
+85,2125729,31,thin plate/encrusting coral alive,validation,0.5962509267470416,18.235294117647058
+86,271653,12,thin plate/encrusting coral bleached,validation,0.07619661443373736,7.0588235294117645
+87,6567169,32,thin plate/encrusting coral dead,validation,1.842041296117446,18.823529411764707
+88,925595,120,transect line,validation,0.25962240555707145,70.58823529411765
+89,359355,36,transect tools,validation,0.10079636293299059,21.176470588235293
+90,22279,2,trash,validation,0.006249091204474954,1.1764705882352942
+91,0,0,turbinaria,validation,0.0,0.0
+92,0,0,turbinaria dead,validation,0.0,0.0
+93,8721425,42,water column,validation,2.446293830871582,24.705882352941178
+94,381153,2,water surface,validation,0.10691053727093865,1.1764705882352942
+95,5608620,49,xeniidae alive,validation,1.57317554249483,28.823529411764703
+96,0,0,Unknown / special label,validation,0.0,0.0
+97,0,0,Unknown / special label,validation,0.0,0.0
+98,0,0,Unknown / special label,validation,0.0,0.0
+99,0,0,Unknown / special label,validation,0.0,0.0
+100,0,0,Unknown / special label,validation,0.0,0.0
+101,0,0,Unknown / special label,validation,0.0,0.0
+102,0,0,Unknown / special label,validation,0.0,0.0
+103,0,0,Unknown / special label,validation,0.0,0.0
+104,0,0,Unknown / special label,validation,0.0,0.0
+105,0,0,Unknown / special label,validation,0.0,0.0
+106,0,0,Unknown / special label,validation,0.0,0.0
+107,0,0,Unknown / special label,validation,0.0,0.0
+108,0,0,Unknown / special label,validation,0.0,0.0
+109,0,0,Unknown / special label,validation,0.0,0.0
+110,0,0,Unknown / special label,validation,0.0,0.0
+111,0,0,Unknown / special label,validation,0.0,0.0
+112,0,0,Unknown / special label,validation,0.0,0.0
+113,0,0,Unknown / special label,validation,0.0,0.0
+114,0,0,Unknown / special label,validation,0.0,0.0
+115,0,0,Unknown / special label,validation,0.0,0.0
+116,0,0,Unknown / special label,validation,0.0,0.0
+117,0,0,Unknown / special label,validation,0.0,0.0
+118,0,0,Unknown / special label,validation,0.0,0.0
+119,0,0,Unknown / special label,validation,0.0,0.0
+120,0,0,Unknown / special label,validation,0.0,0.0
+121,0,0,Unknown / special label,validation,0.0,0.0
+122,0,0,Unknown / special label,validation,0.0,0.0
+123,0,0,Unknown / special label,validation,0.0,0.0
+124,0,0,Unknown / special label,validation,0.0,0.0
+125,0,0,Unknown / special label,validation,0.0,0.0
+126,0,0,Unknown / special label,validation,0.0,0.0
+127,0,0,Unknown / special label,validation,0.0,0.0
+128,0,0,Unknown / special label,validation,0.0,0.0
+129,0,0,Unknown / special label,validation,0.0,0.0
+130,0,0,Unknown / special label,validation,0.0,0.0
+131,0,0,Unknown / special label,validation,0.0,0.0
+132,0,0,Unknown / special label,validation,0.0,0.0
+133,0,0,Unknown / special label,validation,0.0,0.0
+134,0,0,Unknown / special label,validation,0.0,0.0
+135,0,0,Unknown / special label,validation,0.0,0.0
+136,0,0,Unknown / special label,validation,0.0,0.0
+137,0,0,Unknown / special label,validation,0.0,0.0
+138,0,0,Unknown / special label,validation,0.0,0.0
+139,0,0,Unknown / special label,validation,0.0,0.0
+140,0,0,Unknown / special label,validation,0.0,0.0
+141,0,0,Unknown / special label,validation,0.0,0.0
+142,0,0,Unknown / special label,validation,0.0,0.0
+143,0,0,Unknown / special label,validation,0.0,0.0
+144,0,0,Unknown / special label,validation,0.0,0.0
+145,0,0,Unknown / special label,validation,0.0,0.0
+146,0,0,Unknown / special label,validation,0.0,0.0
+147,0,0,Unknown / special label,validation,0.0,0.0
+148,0,0,Unknown / special label,validation,0.0,0.0
+149,0,0,Unknown / special label,validation,0.0,0.0
+150,0,0,Unknown / special label,validation,0.0,0.0
+151,0,0,Unknown / special label,validation,0.0,0.0
+152,0,0,Unknown / special label,validation,0.0,0.0
+153,0,0,Unknown / special label,validation,0.0,0.0
+154,0,0,Unknown / special label,validation,0.0,0.0
+155,0,0,Unknown / special label,validation,0.0,0.0
+156,0,0,Unknown / special label,validation,0.0,0.0
+157,0,0,Unknown / special label,validation,0.0,0.0
+158,0,0,Unknown / special label,validation,0.0,0.0
+159,0,0,Unknown / special label,validation,0.0,0.0
+160,0,0,Unknown / special label,validation,0.0,0.0
+161,0,0,Unknown / special label,validation,0.0,0.0
+162,0,0,Unknown / special label,validation,0.0,0.0
+163,0,0,Unknown / special label,validation,0.0,0.0
+164,0,0,Unknown / special label,validation,0.0,0.0
+165,0,0,Unknown / special label,validation,0.0,0.0
+166,0,0,Unknown / special label,validation,0.0,0.0
+167,0,0,Unknown / special label,validation,0.0,0.0
+168,0,0,Unknown / special label,validation,0.0,0.0
+169,0,0,Unknown / special label,validation,0.0,0.0
+170,0,0,Unknown / special label,validation,0.0,0.0
+171,0,0,Unknown / special label,validation,0.0,0.0
+172,0,0,Unknown / special label,validation,0.0,0.0
+173,0,0,Unknown / special label,validation,0.0,0.0
+174,0,0,Unknown / special label,validation,0.0,0.0
+175,0,0,Unknown / special label,validation,0.0,0.0
+176,0,0,Unknown / special label,validation,0.0,0.0
+177,0,0,Unknown / special label,validation,0.0,0.0
+178,0,0,Unknown / special label,validation,0.0,0.0
+179,0,0,Unknown / special label,validation,0.0,0.0
+180,0,0,Unknown / special label,validation,0.0,0.0
+181,0,0,Unknown / special label,validation,0.0,0.0
+182,0,0,Unknown / special label,validation,0.0,0.0
+183,0,0,Unknown / special label,validation,0.0,0.0
+184,0,0,Unknown / special label,validation,0.0,0.0
+185,0,0,Unknown / special label,validation,0.0,0.0
+186,0,0,Unknown / special label,validation,0.0,0.0
+187,0,0,Unknown / special label,validation,0.0,0.0
+188,0,0,Unknown / special label,validation,0.0,0.0
+189,0,0,Unknown / special label,validation,0.0,0.0
+190,0,0,Unknown / special label,validation,0.0,0.0
+191,0,0,Unknown / special label,validation,0.0,0.0
+192,0,0,Unknown / special label,validation,0.0,0.0
+193,0,0,Unknown / special label,validation,0.0,0.0
+194,0,0,Unknown / special label,validation,0.0,0.0
+195,0,0,Unknown / special label,validation,0.0,0.0
+196,0,0,Unknown / special label,validation,0.0,0.0
+197,0,0,Unknown / special label,validation,0.0,0.0
+198,0,0,Unknown / special label,validation,0.0,0.0
+199,0,0,Unknown / special label,validation,0.0,0.0
+200,0,0,Unknown / special label,validation,0.0,0.0
+201,0,0,Unknown / special label,validation,0.0,0.0
+202,0,0,Unknown / special label,validation,0.0,0.0
+203,0,0,Unknown / special label,validation,0.0,0.0
+204,0,0,Unknown / special label,validation,0.0,0.0
+205,0,0,Unknown / special label,validation,0.0,0.0
+206,0,0,Unknown / special label,validation,0.0,0.0
+207,0,0,Unknown / special label,validation,0.0,0.0
+208,0,0,Unknown / special label,validation,0.0,0.0
+209,0,0,Unknown / special label,validation,0.0,0.0
+210,0,0,Unknown / special label,validation,0.0,0.0
+211,0,0,Unknown / special label,validation,0.0,0.0
+212,0,0,Unknown / special label,validation,0.0,0.0
+213,0,0,Unknown / special label,validation,0.0,0.0
+214,0,0,Unknown / special label,validation,0.0,0.0
+215,0,0,Unknown / special label,validation,0.0,0.0
+216,0,0,Unknown / special label,validation,0.0,0.0
+217,0,0,Unknown / special label,validation,0.0,0.0
+218,0,0,Unknown / special label,validation,0.0,0.0
+219,0,0,Unknown / special label,validation,0.0,0.0
+220,0,0,Unknown / special label,validation,0.0,0.0
+221,0,0,Unknown / special label,validation,0.0,0.0
+222,0,0,Unknown / special label,validation,0.0,0.0
+223,0,0,Unknown / special label,validation,0.0,0.0
+224,0,0,Unknown / special label,validation,0.0,0.0
+225,0,0,Unknown / special label,validation,0.0,0.0
+226,0,0,Unknown / special label,validation,0.0,0.0
+227,0,0,Unknown / special label,validation,0.0,0.0
+228,0,0,Unknown / special label,validation,0.0,0.0
+229,0,0,Unknown / special label,validation,0.0,0.0
+230,0,0,Unknown / special label,validation,0.0,0.0
+231,0,0,Unknown / special label,validation,0.0,0.0
+232,0,0,Unknown / special label,validation,0.0,0.0
+233,0,0,Unknown / special label,validation,0.0,0.0
+234,0,0,Unknown / special label,validation,0.0,0.0
+235,0,0,Unknown / special label,validation,0.0,0.0
+236,0,0,Unknown / special label,validation,0.0,0.0
+237,0,0,Unknown / special label,validation,0.0,0.0
+238,0,0,Unknown / special label,validation,0.0,0.0
+239,0,0,Unknown / special label,validation,0.0,0.0
+240,0,0,Unknown / special label,validation,0.0,0.0
+241,0,0,Unknown / special label,validation,0.0,0.0
+242,0,0,Unknown / special label,validation,0.0,0.0
+243,0,0,Unknown / special label,validation,0.0,0.0
+244,0,0,Unknown / special label,validation,0.0,0.0
+245,0,0,Unknown / special label,validation,0.0,0.0
+246,0,0,Unknown / special label,validation,0.0,0.0
+247,0,0,Unknown / special label,validation,0.0,0.0
+248,0,0,Unknown / special label,validation,0.0,0.0
+249,0,0,Unknown / special label,validation,0.0,0.0
+250,0,0,Unknown / special label,validation,0.0,0.0
+251,0,0,Unknown / special label,validation,0.0,0.0
+252,0,0,Unknown / special label,validation,0.0,0.0
+253,0,0,Unknown / special label,validation,0.0,0.0
+254,0,0,Unknown / special label,validation,0.0,0.0
+255,0,0,Unknown / special label,validation,0.0,0.0
