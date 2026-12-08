@@ -33,4 +33,4 @@ PyYAML==6.0.4
 
 # Локальная среда выполнения
 notebook==7.6.6
-ipykernel==7.4.0
+ipykernel==7.4.0huggingface-hub==2.6.0
